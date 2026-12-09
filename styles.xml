@@ -1,4 +1,5 @@
 <resources>
+    <string name="a11y_desc">Lets HyroOS show its custom volume bar when you press the volume buttons.</string>
     <style name="Hyro" parent="android:Theme.Material.Wallpaper.NoTitleBar">
         <item name="android:windowShowWallpaper">true</item>
         <item name="android:windowIsTranslucent">true</item>

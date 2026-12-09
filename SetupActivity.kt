@@ -20,7 +20,7 @@ class SetupActivity : Activity() {
         }
         box.addView(ImageView(this).apply { setImageResource(R.drawable.hyroos_logo) }, LinearLayout.LayoutParams(dp(220), dp(220)))
         box.addView(TextView(this).apply {
-            text = "Welcome to HyroOS\n\n1. Set HyroOS as your default launcher\n2. Press Finish and enjoy"
+            text = "Welcome to HyroOS\n\n1. Set HyroOS as your default launcher\n2. Hold the home screen to open HyroOS Settings and turn on Volume Bar, Notifications and the Keyboard\n3. Press Finish and enjoy"
             setTextColor(Color.WHITE); textSize = 16f; gravity = Gravity.CENTER; setPadding(0, dp(20), 0, dp(20))
         })
         box.addView(Button(this).apply {

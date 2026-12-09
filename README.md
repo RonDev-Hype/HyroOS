@@ -10,8 +10,7 @@ Switch your System Launcher, Poco Launcher, or any other launcher to **HyroOS**.
 True liquid glass. Buttery animations. Total control.
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-2BFF00?style=for-the-badge&logo=android&logoColor=black)
-![Liquid Glass](https://img.shields.io/badge/Liquid%20Glass-Built%20in-2BFF00?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-1.0-white?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-2.0-white?style=for-the-badge)
 
 </div>
 
@@ -19,39 +18,32 @@ True liquid glass. Buttery animations. Total control.
 
 ## Welcome
 
-HyroOS makes HyperOS-style launchers feel 10x better. Everything is built around one idea: **a smooth phone that looks incredible and is yours to customize.**
+HyroOS makes HyperOS-style launchers feel 10x better: a smooth phone that looks incredible and is yours to customize.
 
-## Available now
+## Features
 
 | Feature | What you get |
 |---|---|
-| **Liquid Glass** | Frosted, glowing glass panels with a live blur of your wallpaper (Android 12+) |
-| **Real app icons** | Your actual app icons, always crisp, no emoji |
-| **App open / close animation** | Tap an app and its icon grows smoothly to fill the screen, then shrinks back to its spot when you close it |
-| **Spam friendly** | Tap open, open, open and close, close, close with no lag |
-| **Animation settings** | Duration, Response, Smoothness, Parallel animation on/off |
-| **Corner control** | Start `15`, Mid `40`, Almost opened `280`, plus a separate Close corner |
+| **Liquid Glass** | Frosted glass panels with live wallpaper blur (Android 12+) |
+| **Home Screen styles** | Columns, icon size, icon shapes (circle, squircle, square), names on/off, wallpaper dim and blur |
+| **Widgets** | Clock and battery widgets |
+| **Smooth folders** | Auto folders (Games, Social, Media, Work) that pop open from the icon |
+| **App open / close animation** | Icon grows to fill the screen and shrinks back. Spam open and close freely |
+| **Animation settings** | Duration, Response, Smoothness, Parallel, Corners (15 / 40 / 280 + close) |
 | **Animation styles** | HyperOS, iOS, OneUI, OriginOS, ColorOS |
-| **Setup screen** | A friendly first-run welcome that helps you set HyroOS as your launcher |
+| **Lock Screen** | Spatial depth lock screen with tilt parallax, fingerprint unlock button, swipe up to unlock |
+| **Unlock animation** | Smooth zoom when you unlock |
+| **Dynamic Island** | Smooth, customizable island for time, charging and notifications |
+| **Volume Bar** | iOS style (transparent glass, tap the dots for Device / Notification / Alarm) or HyroOS style |
+| **Notification Center** | Swipe down from the top-left |
+| **Control Center** | Swipe down from the top-right: Wi-Fi, Bluetooth, Torch, Brightness, Volume |
+| **Recents** | Swipe up from the bottom. Stack or carousel style |
+| **HyroOS Keyboard** | iOS-style keyboard for Android |
+| **Setup screen** | Friendly first-run welcome |
 
 ## Customize it
 
-**Hold any screen on the home screen** to open HyroOS Settings and tune every animation to your taste.
-
-## Coming soon
-
-- New Lock Screen and Home Screen styles, with editing
-- Custom app icons and new widgets
-- Unlock animation
-- iOS-style Volume Bar (Device, Notification, Alarm) and the HyroOS volume bar
-- Custom Notification Center and Control Center
-- Dynamic Island, fully customizable
-- Customizable Recents stack
-- Fingerprint unlock button on the lock screen
-- Spatial wallpaper and a new wallpaper editor
-- Smooth folders
-- iOS-style keyboard for Android
-- Drag down from the top to reach the lock screen
+**Hold the home screen** to open HyroOS Settings. Turn on the Volume Bar, Notification Center and Keyboard from the "Turn on system features" section.
 
 ---
 
