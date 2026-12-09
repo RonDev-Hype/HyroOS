@@ -20,10 +20,11 @@ jobs:
         shell: bash
         run: |
           A=app/src/main
-          mkdir -p $A/java/com/hyroos/launcher $A/res/values $A/res/drawable-nodpi $A/res/mipmap-xxxhdpi
+          mkdir -p $A/java/com/hyroos/launcher $A/res/values $A/res/xml $A/res/drawable-nodpi $A/res/mipmap-xxxhdpi
           cp *.kt $A/java/com/hyroos/launcher/
           cp AndroidManifest.xml $A/
           cp styles.xml $A/res/values/
+          cp method.xml a11y.xml $A/res/xml/
           cp logo.png $A/res/drawable-nodpi/hyroos_logo.png
           cp logo.png $A/res/mipmap-xxxhdpi/ic_launcher.png
           cp app-build.gradle app/build.gradle
